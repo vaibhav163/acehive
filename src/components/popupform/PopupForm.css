@@ -1,0 +1,91 @@
+/* Overlay */
+.dark-popup-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(5, 10, 25, 0.75);
+  backdrop-filter: blur(4px);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+/* Popup Box */
+.dark-popup-box {
+  width: 90%;
+  max-width: 420px;
+  background: linear-gradient(135deg, #0f1528, #101a35);
+  padding: 28px;
+  border-radius: 18px;
+  box-shadow: 0 0 30px rgba(50, 70, 255, 0.2);
+  border: 1px solid rgba(255, 255, 255, 0.06);
+  position: relative;
+  animation: fadeInUp 0.4s ease-out;
+  color: #fff;
+}
+
+/* Close Button */
+.dark-close-btn {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  font-size: 26px;
+  background: none;
+  border: none;
+  color: #aab2d6;
+  cursor: pointer;
+}
+
+/* Form Elements */
+.dark-popup-box label {
+  display: block;
+  margin-top: 14px;
+  color: #d1d7f2;
+  font-size: 15px;
+}
+
+.dark-popup-box input,
+.dark-popup-box textarea {
+  width: 100%;
+  padding: 12px;
+  margin-top: 6px;
+  background: #0c1324;
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  color: #fff;
+  border-radius: 10px;
+  font-size: 14px;
+}
+
+/* Premium Button */
+.theme-btn {
+  width: 100%;
+  margin-top: 18px;
+  padding: 12px;
+  border-radius: 25px;
+  border: none;
+  background: linear-gradient(90deg, #5d6bff, #8f4dff);
+  color: #fff;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.25s;
+}
+
+.theme-btn:hover {
+  box-shadow: 0 0 18px rgba(140, 90, 255, 0.4);
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    transform: translateY(40px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0px);
+    opacity: 1;
+  }
+}

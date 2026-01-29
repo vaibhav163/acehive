@@ -1,0 +1,103 @@
+/* Overview Section */
+
+.overview-section {
+  background-color: #f8f8f8;
+  padding: 80px 20px;
+}
+
+.overview-container {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.overview-main-title {
+  font-size: 2.5rem;
+  font-weight: 400;
+  color: #333;
+  margin: 0 0 30px 0;
+  letter-spacing: 2px;
+}
+
+/* Overview Header */
+.overview-header {
+  display: flex;
+  align-items: center;
+  margin-bottom: 40px;
+}
+
+.overview-title {
+  font-size: 1.8rem;
+  font-weight: 400;
+  color: #D4A574;
+  margin: 0;
+  padding-right: 20px;
+  white-space: nowrap;
+}
+
+.title-underline {
+  flex: 1;
+  height: 2px;
+  background: linear-gradient(to right, #D4A574, transparent);
+  max-width: 300px;
+}
+
+/* Overview Content */
+.overview-content {
+  line-height: 1.8;
+}
+
+.overview-content p {
+  font-size: 1rem;
+  color: #333;
+  margin: 0 0 25px 0;
+  text-align: justify;
+}
+
+.overview-content p:last-child {
+  margin-bottom: 0;
+}
+
+.rera-link {
+  color: #4A90E2;
+  text-decoration: none;
+  transition: color 0.3s;
+}
+
+.rera-link:hover {
+  color: #2E5C8A;
+  text-decoration: underline;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .overview-section {
+    padding: 50px 20px;
+  }
+
+  .overview-main-title {
+    font-size: 2rem;
+  }
+
+  .overview-title {
+    font-size: 1.5rem;
+  }
+
+  .overview-content p {
+    font-size: 0.95rem;
+    text-align: left;
+  }
+}
+
+@media (max-width: 480px) {
+  .overview-main-title {
+    font-size: 1.8rem;
+  }
+
+  .overview-title {
+    font-size: 1.3rem;
+  }
+
+  .title-underline {
+    max-width: 150px;
+  }
+}
