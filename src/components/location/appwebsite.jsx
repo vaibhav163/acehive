@@ -1,10 +1,16 @@
 import React, { useState, useEffect } from 'react';
 import './AceHiveWebsite.css';
+import PopupForm from "../popupform/popupform.jsx";
+import heroImage from "./2.webp";
+import ExplorePopup from "../popupform/ExplorePopup.jsx";
 
 const AceHiveWebsite = () => {
   const [activeSection, setActiveSection] = useState('home');
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [scrolled, setScrolled] = useState(false);
+   const [showPopup, setShowPopup] = useState(false);
+    const [showExplorePopup, setShowExplorePopup] = useState(false);
+  const [scrollTriggered, setScrollTriggered] = useState(false);
 
   useEffect(() => {
     const handleScroll = () => {
@@ -37,7 +43,7 @@ const AceHiveWebsite = () => {
       title: 'Retail Shops',
       size: '350-700 Sq.Ft',
       features: ['Ground Floor', 'High Visibility', 'Premium Location'],
-      image: ''
+      image: heroImage 
     },
     {
       title: 'Food Court',
@@ -48,7 +54,7 @@ const AceHiveWebsite = () => {
     {
       title: 'Studio Apartments',
       size: '400-770 Sq.Ft',
-      features: ['Fully Furnished', 'High ROI', 'Ready to Move'],
+      features: ['Fully Furnished', 'High ROI', 'pre-leased by sarovar portico'],
       image: ''
     }
   ];
@@ -85,6 +91,7 @@ const AceHiveWebsite = () => {
           >
             {mobileMenuOpen ? '✕' : '☰'}
           </button>
+          
 
           <ul className={`nav-links ${mobileMenuOpen ? 'open' : ''}`}>
             <li><a onClick={() => scrollToSection('home')}>Home</a></li>
@@ -95,7 +102,7 @@ const AceHiveWebsite = () => {
             <li><a onClick={() => scrollToSection('contact')}>Contact</a></li>
           </ul>
 
-          <button className="cta-nav-btn">
+          <button className="cta-nav-btn" onClick={() => setShowPopup(true)}>
             Book Site Visit
           </button>
         </div>
@@ -111,8 +118,13 @@ const AceHiveWebsite = () => {
             Premium Commercial Project at Sector 22A, Yamuna Expressway
           </p>
           <div className="hero-buttons">
-            <button className="hero-btn primary">Explore Project</button>
-            <button className="hero-btn secondary">Download Brochure</button>
+            <button className="hero-btn primary" onClick={() => setShowExplorePopup(true)}>Explore Project</button>
+            <button className="hero-btn secondary" onClick={() => setShowPopup(true)}>Download Brochure</button>
+             <PopupForm showPopup={showPopup} setShowPopup={setShowPopup} />
+              <ExplorePopup
+        showExplorePopup={showExplorePopup}
+        setShowExplorePopup={setShowExplorePopup}
+      />
           </div>
 
           {/* Highlights */}
