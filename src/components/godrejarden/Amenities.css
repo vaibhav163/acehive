@@ -1,0 +1,144 @@
+.amenities {
+  background: var(--white);
+}
+
+.amenities-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 30px;
+  margin-bottom: 60px;
+}
+
+.amenity-card {
+  background: var(--off-white);
+  padding: 35px 25px;
+  border-radius: 15px;
+  text-align: center;
+  transition: all 0.3s ease;
+  border: 2px solid transparent;
+}
+
+.amenity-card:hover {
+  background: var(--white);
+  border-color: var(--accent-green);
+  transform: translateY(-8px);
+  box-shadow: 0 10px 30px rgba(45, 95, 63, 0.15);
+}
+
+.amenity-icon {
+  font-size: 3.5rem;
+  margin-bottom: 20px;
+  transition: transform 0.3s ease;
+}
+
+.amenity-card:hover .amenity-icon {
+  transform: scale(1.1);
+}
+
+.amenity-card h3 {
+  color: var(--primary-green);
+  font-size: 1.1rem;
+  margin-bottom: 10px;
+  font-weight: 600;
+}
+
+.amenity-card p {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  margin: 0;
+}
+
+.amenities-cta {
+  background: linear-gradient(135deg, var(--primary-green) 0%, var(--light-green) 100%);
+  padding: 60px 40px;
+  border-radius: 20px;
+  text-align: center;
+  color: var(--white);
+}
+
+.amenities-cta h3 {
+  color: var(--white);
+  font-size: 2rem;
+  margin-bottom: 15px;
+}
+
+.amenities-cta p {
+  color: var(--off-white);
+  font-size: 1.1rem;
+  margin-bottom: 30px;
+  max-width: 600px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.amenities-cta .btn {
+  background: var(--white);
+  color: var(--primary-green);
+}
+
+.amenities-cta .btn:hover {
+  background: var(--off-white);
+  transform: translateY(-3px);
+}
+
+/* Responsive Styles */
+@media (max-width: 1024px) {
+  .amenities-grid {
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+  }
+}
+
+@media (max-width: 768px) {
+  .amenities-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .amenity-card {
+    padding: 30px 20px;
+  }
+
+  .amenity-icon {
+    font-size: 3rem;
+  }
+
+  .amenities-cta {
+    padding: 45px 30px;
+  }
+
+  .amenities-cta h3 {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .amenities-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .amenity-card {
+    padding: 25px 15px;
+  }
+
+  .amenity-icon {
+    font-size: 2.5rem;
+  }
+
+  .amenity-card h3 {
+    font-size: 1rem;
+  }
+
+  .amenities-cta {
+    padding: 35px 20px;
+  }
+
+  .amenities-cta h3 {
+    font-size: 1.5rem;
+  }
+
+  .amenities-cta p {
+    font-size: 1rem;
+  }
+}

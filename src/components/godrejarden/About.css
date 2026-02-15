@@ -1,0 +1,160 @@
+.about {
+  background: var(--off-white);
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 60px;
+  margin-bottom: 60px;
+  align-items: start;
+}
+
+.about-text p {
+  margin-bottom: 20px;
+  line-height: 1.8;
+  font-size: 1.05rem;
+  color: green;
+}
+
+.about-highlights {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.highlight-card {
+  background: var(--white);
+  padding: 30px;
+  border-radius: 15px;
+  text-align: center;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+  transition: all 0.3s ease;
+}
+
+.highlight-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 8px 25px rgba(45, 95, 63, 0.15);
+}
+
+.highlight-icon {
+  font-size: 3rem;
+  margin-bottom: 15px;
+}
+
+.highlight-card h3 {
+  color: var(--primary-green);
+  margin-bottom: 8px;
+  font-size: 1.2rem;
+}
+
+.highlight-card p {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  margin: 0;
+}
+
+.connectivity {
+  background: var(--white);
+  padding: 50px;
+  border-radius: 20px;
+  box-shadow: 0 6px 25px rgba(0, 0, 0, 0.08);
+}
+
+.connectivity h3 {
+  text-align: center;
+  color: var(--primary-green);
+  font-size: 2rem;
+  margin-bottom: 40px;
+}
+
+.connectivity-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 30px;
+}
+
+.connectivity-item {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  padding: 20px;
+  background: var(--off-white);
+  border-radius: 12px;
+  transition: all 0.3s ease;
+}
+
+.connectivity-item:hover {
+  background: var(--accent-green);
+  transform: translateX(5px);
+}
+
+.connectivity-item:hover p {
+  color: var(--white);
+}
+
+.connectivity-item span {
+  font-size: 2rem;
+  flex-shrink: 0;
+}
+
+.connectivity-item p {
+  margin: 0;
+  font-weight: 500;
+  color: var(--text-dark);
+  font-size: 0.95rem;
+  transition: color 0.3s ease;
+}
+
+/* Responsive Styles */
+@media (max-width: 968px) {
+  .about-content {
+    grid-template-columns: 1fr;
+    gap: 40px;
+  }
+
+  .connectivity-grid {
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+  }
+
+  .connectivity {
+    padding: 35px 25px;
+  }
+
+  .connectivity h3 {
+    font-size: 1.75rem;
+  }
+}
+
+@media (max-width: 640px) {
+  .about-highlights {
+    grid-template-columns: 1fr;
+  }
+
+  .connectivity-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+
+  .connectivity {
+    padding: 30px 20px;
+  }
+
+  .connectivity h3 {
+    font-size: 1.5rem;
+    margin-bottom: 30px;
+  }
+
+  .connectivity-item {
+    padding: 15px;
+  }
+
+  .connectivity-item span {
+    font-size: 1.5rem;
+  }
+
+  .about-text p {
+    font-size: 1rem;
+  }
+}
